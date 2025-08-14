@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AdiAI - Transformative AI Solutions</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Poppins Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #F8FAFC; /* Soft white */
+            color: #1F2937; /* Dark gray */
+            scroll-behavior: smooth;
+        }
+        /* Custom animation for fade-in */
+        @keyframes fadeIn {
+            0% { opacity: 0; transform: translateY(20px); }
+            100% { opacity: 1; transform: translateY(0); }
+        }
+        .animate-fade-in {
+            animation: fadeIn 1s ease-out forwards;
+        }
+        /* Delayed fade-in for header elements */
+        .animate-fade-in-delay {
+            animation: fadeIn 1s ease-out 0.3s forwards;
+            opacity: 0;
+        }
+        /* Pulse animation for CTA */
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+        .animate-pulse-cta {
+            animation: pulse  half infinite ease-in-out;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col">
+    <!-- Navigation Bar -->
+    <nav class="fixed top-0 left-0 right-0 bg-white shadow-sm z-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <div class="flex items-center">
+                <h1 class="text-2xl font-bold">AdiAI</h1>
+            </div>
+            <div class="flex space-x-4">
+                <a href="#home" class="text-gray-600 hover:text-blue-500 transition duration-300">Home</a>
+                <a href="#projects" class="text-gray-600 hover:text-blue-500 transition duration-300">Projects</a>
+                <a href="#contact" class="text-gray-600 hover:text-blue-500 transition duration-300">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header Section -->
+    <header class="pt-24 pb-10 px-4 sm:px-6 lg:px-8 bg-white">
+        <div class="max-w-7xl mx-auto flex flex-col items-center text-center">
+            <h1 class="text-4xl sm:text-5xl font-bold tracking-tight animate-fade-in">AdiAI</h1>
+            <p class="mt-2 text-lg font-medium text-gray-600 animate-fade-in-delay">
+                Empowering the future with intelligent solutions.
+            </p>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-grow">
+        <!-- Home Section -->
+        <section id="home" class="py-16 px-4 sm:px-6 lg:px-8 animate-fade-in">
+            <div class="max-w-3xl mx-auto text-center">
+                <h2 class="text-3xl sm:text-4xl font-semibold mb-6">Welcome to AdiAI</h2>
+                <p class="text-lg leading-relaxed mb-8">
+                    At AdiAI, we harness the power of artificial intelligence to transform human lives. Our innovative
+                    solutions empower businesses and individuals to solve complex challenges, streamline processes, and
+                    unlock new possibilities. From intelligent automation to personalized AI agents, we’re here to shape a
+                    smarter, more connected future.
+                </p>
+                <a href="#projects"
+                   class="inline-block bg-blue-500 text-white px-6 py-3 rounded-lg font-medium hover:bg-blue-600 transition duration-300 animate-pulse-cta">
+                    Get Started
+                </a>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="py-16 px-4 sm:px-6 lg:px-8 bg-gradient-to-b from-gray-50 to-white animate-fade-in">
+            <div class="max-w-3xl mx-auto">
+                <h2 class="text-3xl sm:text-4xl font-semibold text-center mb-8">What We Can Build</h2>
+                <div class="grid gap-6">
+                    <div class="p-6 bg-white rounded-lg shadow-sm hover:shadow-md transform hover:scale-105 transition duration-300">
+                        <h3 class="text-xl font-medium">RAG Workflows</h3>
+                        <p class="mt-2 text-gray-600">
+                            Build retrieval-augmented generation workflows to deliver precise, context-aware AI responses
+                            for your business needs.
+                        </p>
+                    </div>
+                    <div class="p-6 bg-white rounded-lg shadow-sm hover:shadow-md transform hover:scale-105 transition duration-300">
+                        <h3 class="text-xl font-medium">AI Agents</h3>
+                        <p class="mt-2 text-gray-600">
+                            Create intelligent, autonomous AI agents that automate tasks and enhance decision-making
+                            processes.
+                        </p>
+                    </div>
+                    <div class="p-6 bg-white rounded-lg shadow-sm hover:shadow-md transform hover:scale-105 transition duration-300">
+                        <h3 class="text-xl font-medium">Custom AI Solutions</h3>
+                        <p class="mt-2 text-gray-600">
+                            Tailored AI solutions designed to address your unique challenges and drive innovation across
+                            industries.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="py-16 px-4 sm:px-6 lg:px-8 bg-gradient-to-b from-gray-50 to-white animate-fade-in">
+            <div class="max-w-3xl mx-auto text-center">
+                <h2 class="text-3xl sm:text-4xl font-semibold mb-6">Get in Touch</h2>
+                <p class="text-lg text-gray-600 mb-4">
+                    Have a question or ready to start your AI journey? Reach out to us!
+                </p>
+                <p class="text-lg font-medium mb-6">Email: adi.artificialintelligence@gmail.com</p>
+                <a href="mailto:adi.artificialintelligence@gmail.com"
+                   class="inline-block bg-blue-500 text-white px-6 py-3 rounded-lg font-medium hover:bg-blue-600 transition duration-300">
+                    Contact Us
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="py-6 px-4 sm:px-6 lg:px-8 bg-white border-t">
+        <div class="max-w-7xl mx-auto text-center">
+            <p class="text-gray-600">&copy; 2025 AdiAI. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
